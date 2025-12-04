@@ -1,0 +1,157 @@
+Número,Fecha (dd/mm/aa),Nombre actividad,Costo,Presupuesto,Tiempo invertido,Tipo,Momento,No. de personas
+1,11 de agosto del 2025,Uber,30.0,50.0,8.0,Transporte,Mañana,1.0
+2,11 de agosto del 2025,Sabritas,35.0,50.0,3.0,Alimento,Mañana,1.0
+3,12 de agosto del 2025,Uber ,21.0,50.0,8.0,Transporte,Mañana,1.0
+4,12 de agosto del 2025,Ahorro de dinero,350.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+5,13 de agosto del 2025,Uber,25.0,50.0,8.0,Transporte,Mañana,1.0
+6,13 de agosto del 2025,Frappe ,80.0,100.0,20.0,Alimento,Tarde,1.0
+7,14 de agosto del 2025,Uber,25.0,50.0,8.0,Transporte,Mañana,1.0
+8,14 de agosto del 2025,Uber,16.0,50.0,8.0,Transporte,Tarde,1.0
+9,15 de agosto del 2025,Uber ,27.0,50.0,8.0,Transporte,Mañana,1.0
+10,15 de agosto del 2025,Comida ,180.0,250.0,60.0,Alimento,Tarde,1.0
+11,15 de agosto del 2025,Salida de amigos,200.0,300.0,120.0,Entretenimiento/ocio,Noche,4.0
+12,16 de agosto del 2025,Desayuno ,160.0,250.0,30.0,Alimento,Mañana,1.0
+13,16 de agosto del 2025,Uber,50.0,100.0,15.0,Transporte,Tarde,1.0
+14,17 de agosto del 2025,Desayuno,180.0,250.0,30.0,Alimento,Mañana,1.0
+15,17 de agosto del 2025,Uber,25.0,50.0,10.0,Transporte,Tarde,1.0
+16,18 de agosto del 2025,Uber,28.0,50.0,8.0,Transporte,Mañana,1.0
+17,18 de agosto del 2025,Uber,33.0,50.0,8.0,Transporte,Mañana,1.0
+18,19 de agosto del 2025,Uber,45.0,50.0,8.0,Transporte,Mañana,1.0
+19,19 de agosto del 2025,Uber,38.0,50.0,8.0,Transporte,Tarde,1.0
+20,19 de agosto del 2025,Uber,27.0,50.0,8.0,Transporte,Tarde,1.0
+21,19 de agosto del 2025,Uber,39.0,50.0,8.0,Transporte,Noche,1.0
+22,20 de agosto del 2025,Uber,34.0,50.0,8.0,Transporte,Mañana,1.0
+23,20 de agosto del 2025,Alimento,54.0,60.0,10.0,Alimento,Tarde,5.0
+24,21 de agosto del 2025,Viaje,250.0,300.0,120.0,Transporte,Tarde,1.0
+25,21 de agosto del 2025,Uber,44.0,50.0,8.0,Transporte,Tarde,1.0
+26,22 de agosto del 2025,Uber ,38.0,50.0,8.0,Transporte,Mañana,1.0
+27,22 de agosto del 2025,Salida de amigos ,140.0,250.0,60.0,Alimento,Noche,1.0
+28,23 de agosto del 2025,Super,1080.0,1200.0,60.0,Alimento,Mañana,1.0
+29,23 de agosto del 2025,Bebida,110.0,200.0,60.0,Alimento,Noche,1.0
+30,24 de agosto del 2025,Viaje,250.0,300.0,120.0,Transporte,Tarde,1.0
+31,25 de agosto del 2025,Mallas,180.0,200.0,5.0,Deporte,Mañana,1.0
+32,25 de agosto del 2025,Uber,25.0,50.0,8.0,Transporte,Mañana,1.0
+33,25 de agosto del 2025,Uber,33.0,50.0,8.0,Transporte,Tarde,1.0
+34,25 de agosto del 2025,Uber,48.0,50.0,10.0,Transporte,Noche,1.0
+35,26 de agosto del 2025,Uber,23.0,50.0,8.0,Transporte,Mañana,1.0
+36,26 de agosto del 2025,Uber,29.0,50.0,8.0,Transporte,Tarde,1.0
+37,26 de agosto del 2025,Uber,36.0,50.0,15.0,Transporte,Tarde,1.0
+38,26 de agosto del 2025,Uber,44.0,50.0,15.0,Transporte,Noche,1.0
+39,27 de agosto del 2025,Uber,38.0,50.0,8.0,Transporte,Mañana,1.0
+40,27 de agosto del 2025,Uber ,40.0,50.0,8.0,Transporte,Tarde,1.0
+41,27 de agosto del 2025,Elote,75.0,100.0,10.0,Alimento,Noche,1.0
+42,28 de agosto del 2025,Uber,52.0,60.0,8.0,Transporte,Mañana,1.0
+43,29 de agosto del 2025,Uber,32.0,50.0,8.0,Transporte,Mañana,1.0
+44,29 de agosto del 2025,Comida ,260.0,300.0,60.0,Alimento,Tarde,1.0
+45,29 de agosto del 2025,Comida,150.0,200.0,60.0,Alimento,Noche,1.0
+46,30 de agosto del 2025,Bebida,30.0,50.0,5.0,Alimento,Mañana,1.0
+47,30 de agosto del 2025,Salida de amigos,150.0,200.0,120.0,Entretenimiento/ocio,Noche,5.0
+48,30 de agosto del 2025,0,0.0,0.0,0.0,0,0,0.0
+49,1 de septiembre del 2025,0,0.0,0.0,0.0,0,0,0.0
+50,1 de septiembre del 2025,Super,1100.0,1500.0,60.0,Alimento,Tarde,1.0
+51,1 de septiembre del 2025,Gasolina,1500.0,1800.0,5.0,Transporte,Tarde,1.0
+52,2 de septiembre del 2025,Sabritas,45.0,50.0,5.0,Alimento,Tarde,1.0
+53,2 de septiembre del 2025,0,0.0,0.0,0.0,0,0,0.0
+54,2 de septiembre del 2025,0,0.0,0.0,0.0,0,0,0.0
+55,3 de septiembre del 2025,Alimento,150.0,200.0,60.0,Alimento,Mañana,3.0
+56,3 de septiembre del 2025,Sabritas,35.0,50.0,5.0,Alimento,Tarde,1.0
+57,3 de septiembre del 2025,0,0.0,0.0,0.0,0,0,0.0
+58,4 de septiembre del 2025,Costco,1200.0,1500.0,50.0,Alimento,Tarde,1.0
+59,4 de septiembre del 2025,0,0.0,0.0,0.0,0,0,0.0
+60,4 de septiembre del 2025,0,0.0,0.0,0.0,0,0,0.0
+61,5 de septiembre del 2025,Comida,100.0,300.0,60.0,Alimento,Tarde,4.0
+62,5 de septiembre del 2025,Cine,150.0,300.0,120.0,Entretenimiento/ocio,Tarde,3.0
+63,5 de septiembre del 2025,Sabritas,56.0,60.0,5.0,Alimento,Noche,1.0
+64,6 de septiembre del 2025,0,0.0,0.0,0.0,0,0,0.0
+65,6 de septiembre del 2025,0,0.0,0.0,0.0,0,0,0.0
+66,6 de septiembre del 2025,0,0.0,0.0,0.0,0,0,0.0
+67,7 de septiembre del 2025,Desayuno,275.0,300.0,60.0,Alimento,Mañana,3.0
+68,7 de septiembre del 2025,0,0.0,0.0,0.0,0,0,0.0
+69,8 de septiembre del 2025,Bebida,65.0,70.0,10.0,Alimento,Mañana,4.0
+70,8 de septiembre del 2025,0,0.0,0.0,0.0,0,0,0.0
+71,8 de septiembre del 2025,Medicina,255.0,400.0,15.0,Salud,Tarde,0.0
+72,9 de septiembre del 2025,Bebida,85.0,100.0,15.0,Alimento,Noche,2.0
+73,10 de septiembre del 2025,Desayuno,285.0,300.0,60.0,Alimento,Mañana,6.0
+74,11 de septiembre ,Brownie,30.0,60.0,15.0,Alimento,Mañana,4.0
+75,12 de septiembre ,Bebida,120.0,200.0,60.0,Alimento,Noche,2.0
+301,11 de septiembre del 2025,Ahorro de dinero,249.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+302,12 de septiembre del 2025,Uber,36.0,60.0,8.0,Transporte,Mañana,1.0
+303,13 de septiembre del 2025,Ahorro de dinero,216.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+304,14 de septiembre del 2025,Uber,46.0,60.0,8.0,Transporte,Mañana,1.0
+305,15 de septiembre del 2025,Ahorro de dinero,246.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+306,16 de septiembre del 2025,Uber,44.0,60.0,8.0,Transporte,Mañana,1.0
+307,17 de septiembre del 2025,Sabritas,38.0,50.0,3.0,Alimento,Tarde,1.0
+308,18 de septiembre del 2025,Uber,46.0,60.0,8.0,Transporte,Mañana,1.0
+309,19 de septiembre del 2025,Ahorro de dinero,318.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+310,20 de septiembre del 2025,Ahorro de dinero,220.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+311,21 de septiembre del 2025,Uber,43.0,60.0,8.0,Transporte,Mañana,1.0
+312,22 de septiembre del 2025,Uber,21.0,60.0,8.0,Transporte,Mañana,1.0
+313,23 de septiembre del 2025,Uber,50.0,60.0,8.0,Transporte,Mañana,1.0
+314,24 de septiembre del 2025,Uber,47.0,60.0,8.0,Transporte,Mañana,1.0
+315,25 de septiembre del 2025,Ahorro de dinero,306.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+316,26 de septiembre del 2025,Uber,30.0,60.0,8.0,Transporte,Mañana,1.0
+317,27 de septiembre del 2025,Sabritas,43.0,50.0,3.0,Alimento,Tarde,1.0
+318,28 de septiembre del 2025,Uber,32.0,60.0,8.0,Transporte,Mañana,1.0
+319,29 de septiembre del 2025,Ahorro de dinero,335.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+320,30 de septiembre del 2025,Ahorro de dinero,338.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+321,1 de octubre del 2025,Uber,22.0,60.0,8.0,Transporte,Mañana,1.0
+322,2 de octubre del 2025,Ahorro de dinero,342.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+323,3 de octubre del 2025,Ahorro de dinero,217.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+324,4 de octubre del 2025,Uber,50.0,60.0,8.0,Transporte,Mañana,1.0
+325,5 de octubre del 2025,Uber,27.0,60.0,8.0,Transporte,Mañana,1.0
+326,6 de octubre del 2025,Uber,32.0,60.0,8.0,Transporte,Mañana,1.0
+327,7 de octubre del 2025,Sabritas,43.0,50.0,3.0,Alimento,Tarde,1.0
+328,8 de octubre del 2025,Sabritas,30.0,50.0,3.0,Alimento,Tarde,1.0
+329,9 de octubre del 2025,Uber,48.0,60.0,8.0,Transporte,Mañana,1.0
+330,10 de octubre del 2025,Sabritas,41.0,50.0,3.0,Alimento,Tarde,1.0
+331,11 de octubre del 2025,Sabritas,37.0,50.0,3.0,Alimento,Tarde,1.0
+332,12 de octubre del 2025,Sabritas,44.0,50.0,3.0,Alimento,Tarde,1.0
+333,13 de octubre del 2025,Ahorro de dinero,268.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+334,14 de octubre del 2025,Ahorro de dinero,295.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+335,15 de octubre del 2025,Sabritas,45.0,50.0,3.0,Alimento,Tarde,1.0
+336,16 de octubre del 2025,Ahorro de dinero,300.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+337,17 de octubre del 2025,Sabritas,37.0,50.0,3.0,Alimento,Tarde,1.0
+338,18 de octubre del 2025,Uber,52.0,60.0,8.0,Transporte,Mañana,1.0
+339,19 de octubre del 2025,Sabritas,31.0,50.0,3.0,Alimento,Tarde,1.0
+340,20 de octubre del 2025,Ahorro de dinero,232.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+341,21 de octubre del 2025,Uber,40.0,60.0,8.0,Transporte,Mañana,1.0
+342,22 de octubre del 2025,Uber,38.0,60.0,8.0,Transporte,Mañana,1.0
+343,23 de octubre del 2025,Ahorro de dinero,247.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+344,24 de octubre del 2025,Sabritas,36.0,50.0,3.0,Alimento,Tarde,1.0
+345,25 de octubre del 2025,Sabritas,49.0,50.0,3.0,Alimento,Tarde,1.0
+346,26 de octubre del 2025,Sabritas,45.0,50.0,3.0,Alimento,Tarde,1.0
+347,27 de octubre del 2025,Uber,49.0,60.0,8.0,Transporte,Mañana,1.0
+348,28 de octubre del 2025,Sabritas,49.0,50.0,3.0,Alimento,Tarde,1.0
+349,29 de octubre del 2025,Uber,32.0,60.0,8.0,Transporte,Mañana,1.0
+350,30 de octubre del 2025,Ahorro de dinero,304.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+351,31 de octubre del 2025,Sabritas,30.0,50.0,3.0,Alimento,Tarde,1.0
+352,1 de noviembre del 2025,Sabritas,36.0,50.0,3.0,Alimento,Tarde,1.0
+353,2 de noviembre del 2025,Ahorro de dinero,294.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+354,3 de noviembre del 2025,Ahorro de dinero,246.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+355,4 de noviembre del 2025,Uber,46.0,60.0,8.0,Transporte,Mañana,1.0
+356,5 de noviembre del 2025,Ahorro de dinero,299.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+357,6 de noviembre del 2025,Uber,59.0,60.0,8.0,Transporte,Mañana,1.0
+358,7 de noviembre del 2025,Ahorro de dinero,259.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+359,8 de noviembre del 2025,Uber,58.0,60.0,8.0,Transporte,Mañana,1.0
+360,9 de noviembre del 2025,Ahorro de dinero,231.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+361,10 de noviembre del 2025,Uber,54.0,60.0,8.0,Transporte,Mañana,1.0
+362,11 de noviembre del 2025,Sabritas,34.0,50.0,3.0,Alimento,Tarde,1.0
+363,12 de noviembre del 2025,Ahorro de dinero,288.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+364,13 de noviembre del 2025,Ahorro de dinero,247.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+365,14 de noviembre del 2025,Sabritas,48.0,50.0,3.0,Alimento,Tarde,1.0
+366,15 de noviembre del 2025,Sabritas,50.0,50.0,3.0,Alimento,Tarde,1.0
+367,16 de noviembre del 2025,Sabritas,43.0,50.0,3.0,Alimento,Tarde,1.0
+368,17 de noviembre del 2025,Sabritas,50.0,50.0,3.0,Alimento,Tarde,1.0
+369,18 de noviembre del 2025,Uber,23.0,60.0,8.0,Transporte,Mañana,1.0
+370,19 de noviembre del 2025,Sabritas,43.0,50.0,3.0,Alimento,Tarde,1.0
+371,20 de noviembre del 2025,Ahorro de dinero,280.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+372,21 de noviembre del 2025,Uber,40.0,60.0,8.0,Transporte,Mañana,1.0
+373,22 de noviembre del 2025,Ahorro de dinero,330.0,350.0,2.0,Ahorro inversión,Tarde,1.0
+374,23 de noviembre del 2025,Sabritas,34.0,50.0,3.0,Alimento,Tarde,1.0
+375,24 de noviembre del 2025,Sabritas,37.0,50.0,3.0,Alimento,Tarde,1.0
+376,25 de noviembre del 2025,Uber,24.0,60.0,8.0,Transporte,Mañana,1.0
+377,26 de noviembre del 2025,Sabritas,42.0,50.0,3.0,Alimento,Tarde,1.0
+378,27 de noviembre del 2025,Uber,46.0,60.0,8.0,Transporte,Mañana,1.0
+379,28 de noviembre del 2025,Uber,43.0,60.0,8.0,Transporte,Mañana,1.0
+380,29 de noviembre del 2025,Uber,39.0,60.0,8.0,Transporte,Mañana,1.0
+381,30 de noviembre del 2025,Uber,31.0,60.0,8.0,Transporte,Mañana,1.0
